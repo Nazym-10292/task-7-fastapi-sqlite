@@ -2,6 +2,8 @@
 
 API добавляет, показывает, изменяет и удаляет записи студентов. SQLite-файл и таблица создаются при запуске, данные сохраняются между запусками.
 
+Исходное задание: [Muhadev-dev/task-7-fastapi-sqlite](https://github.com/Muhadev-dev/task-7-fastapi-sqlite).
+
 **Технологии:** Python, FastAPI, Pydantic, Uvicorn, SQLite.
 
 Создание и активация окружения:
